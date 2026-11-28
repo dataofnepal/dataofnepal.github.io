@@ -4408,7 +4408,7 @@ samp {
 }
 body {
   font-family: "open sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  background-color: #2f4050;
+  background-color: #fff;
   font-size: 13px;
   color: #676a6c;
   overflow-x: hidden;
@@ -9815,4 +9815,52 @@ body.md-skin {
   #page-wrapper {
     margin: 0;
   }
+}
+/* Logo header styling */
+.site-logo-bar {
+  border-bottom: 1px solid #e7eaec;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto
+}
+.site-logo-bar img {
+  height: 56px;
+  width: auto;
+  display: block;
+}
+.site-logo-bar .tagline {
+  color: #1c84c6;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: bold;
+  padding-left: 5px;
+}
+/* Sidebar logo */
+.sidebar-logo {
+  padding: 18px 16px;
+  background: #ffffff;
+  border-bottom: 1px solid #e7eaec;
+  text-align: center;
+}
+.sidebar-logo img {
+  max-width: 160px;
+  height: auto;
+}
+@media (max-width: 768px) {
+  .site-logo-bar img { height: 42px; }
+  .site-logo-bar .tagline { display: block; font-size: 10px; }
+}
+.main-content {
+  color: #222; font-size: 16px; line-height: 1.6;
+}
+.news-header { 
+  color: #1c84c6; 
+  font-weight: bold; 
+  padding-bottom: 10px; 
+}
+.border-bottom {
+  border-bottom: 1px solid #1c84c6 !important; 
 }
