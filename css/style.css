@@ -4573,11 +4573,13 @@ video {
   padding: 20px 10px 40px;
 }
 #page-wrapper {
+  width: calc(100% - 220px);
+  margin: 0 auto;
   padding: 0 15px;
   position: relative !important;
   flex-shrink: 1;
-  width: calc(100% - 220px);
 }
+
 @media (min-width: 768px) {
   #page-wrapper {
     position: inherit;
