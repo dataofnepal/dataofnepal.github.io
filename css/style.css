@@ -851,8 +851,7 @@ h5 {
   font-weight: 600;
 }
 .nav > li > a {
-  color: #a7b1c2;
-  font-weight: 600;
+  color: #1c84c6;
   padding: 14px 20px 14px 25px;
   display: block;
 }
@@ -873,8 +872,7 @@ h5 {
 }
 .navbar-default .nav > li > a:hover,
 .navbar-default .nav > li > a:focus {
-  background-color: #293846;
-  color: white;
+  color: #293846;
 }
 .nav .open > a,
 .nav .open > a:hover,
@@ -1016,13 +1014,13 @@ h5 {
 .pace-done .nav-header {
   transition: all 0.4s;
 }
-ul.nav-second-level {
+/* ul.nav-second-level {
   background: #293846;
 }
 .nav > li.active {
   border-left: 4px solid #19aa8d;
   background: #293846;
-}
+} */
 .nav.nav-second-level > li.active {
   border: none;
 }
@@ -1098,8 +1096,7 @@ ul.nav-second-level {
   border: none;
 }
 .nav-second-level li a {
-  padding: 7px 10px 7px 10px;
-  padding-left: 52px;
+  padding: 7px 10px 7px 15px;
 }
 .fixed-sidebar.mini-navbar .nav-second-level.collapsing li a,
 .nav-second-level.collapsing li a {
